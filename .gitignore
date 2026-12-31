@@ -1,0 +1,6 @@
+.build/
+.DS_Store
+*.app/
+cache/
+build/
+.local/
