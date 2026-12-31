@@ -29,7 +29,7 @@
 - Apple Silicon Mac，macOS 14 或以上。
 - 建置需要 Xcode Command Line Tools（開發時使用 Swift 6.2）。
 
-目前只在 macOS 27.3 的 M4 MacBook Air 實測過。
+目前只在 macOS 27.3 的 M4 MacBook Air 實測過。自動測試另在 macOS 26 通過，但尚未在 macOS 14 與 15 實際執行。不支援 Intel Mac。
 
 ## 建置與安裝
 
