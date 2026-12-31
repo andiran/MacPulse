@@ -1,5 +1,7 @@
 # Mac 脈動（MacPulse）
 
+> MacPulse is a lightweight system monitor for Apple Silicon Macs (macOS 14+), built with Swift, SwiftUI and AppKit. The interface is in Traditional Chinese only.
+
 輕量的 macOS 系統監控工具。用桌面面板和選單列顯示 CPU、記憶體與磁碟用量，也把平常要翻好幾層「系統設定」才看得到的本機資訊放在同一個視窗。
 
 以 Swift、SwiftUI 與 AppKit 寫成，沒有第三方套件，介面為繁體中文。
