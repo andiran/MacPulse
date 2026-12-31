@@ -87,6 +87,8 @@ bash dev.sh run
 
 數值計算方式見 [src/README.md](src/README.md)，版本變更見 [CHANGELOG.md](CHANGELOG.md)。
 
+資安問題請依 [SECURITY.md](SECURITY.md) 的方式私下回報，不要直接公開細節。
+
 ## 授權
 
 採用 [MIT 授權](LICENSE)。
